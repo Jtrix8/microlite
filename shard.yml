@@ -1,0 +1,116 @@
+name: microlite
+version: 0.1.0
+
+dependencies:
+  marten:
+    github: martenframework/marten
+  
+
+  marten_auth:
+    github: martenframework/marten-auth
+  
+  local_time_helper:
+    github: anamba/local_time_helper.cr
+
+  quartz_mailer:
+    github: amberframework/quartz-mailer
+    version: ~> 0.8.0
+    branch: master
+
+  gravatarcr:
+    github: ChangJoo-Park/gravatarcr
+
+  cli:
+    github: amberframework/cli
+    version: ~> 0.11.3
+
+  compiled_license:
+    github: elorest/compiled_license
+    version: ~> 1.2.2
+
+  mochi:
+    github: awcrotwell/mochi
+    branch: master
+
+  granite:
+    github: amberframework/granite
+
+  kilt:
+    github: jeromegn/kilt
+    version: ~> 0.6.0
+
+  kilt-components:
+    github: vici37/kilt-components
+
+  liquid:
+    github: dare892/liquid.cr
+    branch: chore/bump-version-crystal1.0.0
+
+  micrate:
+    github: amberframework/micrate
+    version: ~> 0.15.0
+
+  mysql:
+    github: crystal-lang/crystal-mysql
+    version: ~> 0.14.0
+
+  pg:
+    github: will/crystal-pg
+    version: ~> 0.26.0
+
+  redis:
+    github: stefanwille/crystal-redis
+    version: ~> 2.8.0
+
+  shell-table:
+    github: luckyframework/shell-table.cr
+    version: ~> 0.9.3
+
+  slang:
+    github: jeromegn/slang
+    version: ~> 1.7.1
+
+  inflector:
+    github: phoffer/inflector.cr
+    version: ~> 1.0.0
+
+  jasper_helpers:
+    github: amberframework/jasper-helpers
+    version: ~> 1.2.2
+
+  artanis:
+    github: ysbaddaden/artanis
+
+  teeplate:
+    github: amberframework/teeplate
+    version: ~> 0.11.2
+
+  exception_page:
+    github: crystal-loot/exception_page
+    version: ~> 0.5.0
+
+  i18n:
+    github: crystal-i18n/i18n
+    version: ~> 0.2.2
+
+  slack:
+    github: DougEverly/slack.cr
+
+  authorize:
+    github: amberplugin/authorize
+
+  amber_render_module:
+    github: damianham/amber_render_module
+    version: ~> 0.1.3
+
+  yaml_mapping:
+    github: crystal-lang/yaml_mapping.cr
+    version: ~> 0.1.0
+
+  json_mapping:
+    github: crystal-lang/json_mapping.cr
+    version: ~> 0.1.0
+    
+  jwt:
+    github: crystal-community/jwt
+    version: ~> 1.6.1
